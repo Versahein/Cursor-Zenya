@@ -5,11 +5,11 @@
 
 # Cursor-Zenya
 
-☝️ iPad-inspired cursor, now on Windows.
+iPad-inspired cursor, now on Windows.
 
 **Bringing the iPadOS 26 cursor style to Windows.**
 
-No Tail · Rounded Shape · Soft Cool Blue Gradient
+Tailless Modern Style · Rounded Shape · Soft Cool Blue Gradient
 
 Designed for the rounded UI of Windows 11, with the hotspot fine-tuned to 5,5 — balancing visual design with pointer accuracy.
 
@@ -19,9 +19,9 @@ Designed for the rounded UI of Windows 11, with the hotspot fine-tuned to 5,5 �
 
 </div>
 
-## English
+## Background
 
-☝️ Bringing the iPadOS 26 cursor style to Windows.
+Bringing the iPadOS 26 cursor style to Windows.
 
 The updated cursor introduced with iPadOS 26, alongside Liquid Glass, caught my attention.
 
@@ -49,7 +49,7 @@ The current version focuses on a clean gradient appearance and does not include 
 <img src="assets/install-guide.jpg" alt="Installation and setup guide" width="720">
 </div>
 
-1. **Download and install**: download `Zenya_Cursor_Installer_Package_20261019.zip`, unzip it, and double-click `双击安装.cmd` to install and apply the cursor set automatically (your current settings are backed up on first install; only the current user is modified, no admin rights needed).
+1. **Download and install**: download the [latest Release package](https://github.com/Versahein/Cursor-Zenya/releases/latest), unzip it, and double-click `双击安装.cmd` to install and apply the cursor set automatically (your current settings are backed up on first install; only the current user is modified, no admin rights needed).
 2. **Enable pointer shadow (required)**: this is a light-colored cursor set, so please enable **Mouse Pointer Shadow**, otherwise it may be hard to see on light backgrounds. Path: Settings → Bluetooth & devices → Mouse → Additional mouse settings → Pointers → Enable pointer shadow.
 3. **Manual customization (optional)**: you can also pick the .cur / .ani files in `Cursors/` one by one via Settings → Personalization → Themes → Mouse cursor. On older Windows (Win7/Win10), the path is similar: Control Panel → Appearance and Personalization → Mouse → Pointers → Customize.
 
