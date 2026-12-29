@@ -50,12 +50,12 @@ And that's how Cursor-Zenya came to be.
 
 1. **Download and install**: download the [latest Release package](https://github.com/Versahein/Cursor-Zenya/releases/latest), unzip it, and double-click `双击安装.cmd` to install and apply the cursor set automatically (your current settings are backed up on first install; only the current user is modified, no admin rights needed).
 2. **Enable pointer shadow (required)**: this is a light-colored cursor set, so please enable **Mouse Pointer Shadow**, otherwise it may be hard to see on light backgrounds. Path: Settings → Bluetooth & devices → Mouse → Additional mouse settings → Pointers → Enable pointer shadow.
-3. **Manual customization (optional)**: you can also pick the .cur / .ani files in `Cursors/` one by one via Settings → Personalization → Themes → Mouse cursor. On older Windows (Win7/Win10), the path is similar: Control Panel → Appearance and Personalization → Mouse → Pointers → Customize.
+3. **Legacy diagonal-resize design (optional)**: to use the classic diagonal-resize design, replace the corresponding .cur files manually via Settings → Personalization → Themes → Mouse cursor, browsing to the files in the `斜角缩放旧设计（按喜好选用-手动替换）/` folder. On older Windows (Win7/Win10), the path is similar: Control Panel → Appearance and Personalization → Mouse → Pointers → Customize.
 
 ## Restore
 
 - **Restore previous settings** (`双击还原.cmd`): bring back the cursor settings saved before installation; the backup is deleted after restoring.
-- **Reset to Windows default** (`恢复Windows默认光标.cmd`): force-restore the standard Windows cursors without deleting the pre-install backup. This is different from restoring your previous settings.
+- **Reset to Windows default** (`双击还原Windows默认指针.cmd`): force-restore the standard Windows cursors without deleting the pre-install backup. This is different from restoring your previous settings.
 
 ## Compatibility
 
