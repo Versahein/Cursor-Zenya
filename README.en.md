@@ -41,7 +41,6 @@ And that's how Cursor-Zenya came to be.
 - **Optimized Hotspot** — Fine-tuned to position 5,5, balancing visual design with pointer accuracy.
 - **Windows Compatibility** — Designed to complement the Windows 11 UI and cover commonly used cursor states.
 
-The current version focuses on a clean gradient appearance and does not include Liquid Glass effects yet.
 
 ## Installation
 
